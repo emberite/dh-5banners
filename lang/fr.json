@@ -1,0 +1,176 @@
+{
+  "TYPES": {
+    "Item": {
+      "dh-5banners": {
+        "faction": "Faction"
+      }
+    }
+  },
+  "DH5B": {
+    "Tab": {
+      "Label": "Factions",
+      "OpenFaction": "Ouvrir la faction",
+      "Expand": "Afficher les détails et les notes",
+      "Collapse": "Masquer les détails",
+      "Forget": "Retirer de ce personnage",
+      "ForgetConfirm": "Retirer <strong>{faction}</strong> de l’onglet Factions de {actor} ? Sa réputation auprès d’elle sera perdue.",
+      "Notes": "Vos notes",
+      "NotesPlaceholder": "Contacts, services dus, rancunes…",
+      "Empty": "Aucune faction rencontrée pour l’instant.",
+      "EmptyGM": "Glissez une faction depuis l’onglet Objets de la barre latérale sur cette feuille (ou sur la feuille de groupe) quand les personnages la rencontrent."
+    },
+    "Rating": {
+      "nemeses": "Ennemis jurés",
+      "enemies": "Ennemis",
+      "unfriendly": "Inamical",
+      "neutral": "Neutre",
+      "friendly": "Amical",
+      "allies": "Alliés",
+      "closeAllies": "Proches alliés"
+    },
+    "Relations": {
+      "Title": "Relations",
+      "Hint": "Les rapports de cette faction avec les autres, d’Ennemis jurés (−3) à Proches alliés (+3). Plus la relation est intense, plus la faction agira pour ou contre l’autre, même à ses propres risques.",
+      "MirrorHint": "Les changements sont répercutés sur l’autre faction.",
+      "NotePlaceholder": "Pourquoi ? (vieille rancune, accord commercial…)",
+      "Remove": "Supprimer la relation",
+      "Add": "Ajouter une relation…",
+      "DropHint": "ou déposez une faction ici",
+      "None": "Aucune relation pour l’instant.",
+      "UnknownHint": "pas encore rencontrée par ce personnage"
+    },
+    "Reputation": {
+      "Progress": "{into} sur {per} vers {next}",
+      "MarkPositive": "Cocher une réputation positive",
+      "MarkNegative": "Cocher une réputation négative",
+      "Footer": "La réputation évolue à chaque acte accompli pour ou contre une faction.",
+      "RuleLink": "Règle de réputation"
+    },
+    "Rule": {
+      "Title": "Réputation (règle maison)",
+      "Intro": "Chaque personnage a une réputation auprès de chaque faction qu’il a rencontrée. Elle utilise la même échelle que les relations entre factions, d’Ennemis jurés (−3) à Proches alliés (+3), et chaque personnage commence à Neutre.",
+      "Marks": "Quand un personnage fait quelque chose dont la faction entendrait parler, le MJ coche de la réputation : une marque positive pour les actes qui aident la faction ou les siens, une marque négative pour ceux qui lui nuisent ou la déshonorent. Toutes les {per} marques dans un sens, la réputation change d’un cran. Les marques dans l’autre sens effacent d’abord les marques existantes : une réputation peut donc remonter du bord du gouffre.",
+      "MarksOne": "Quand un personnage fait quelque chose dont la faction entendrait parler, le MJ change sa réputation d’un cran : vers le haut pour les actes qui aident la faction ou les siens, vers le bas pour ceux qui lui nuisent ou la déshonorent.",
+      "Standing": "Réputation",
+      "Shifts": "Les grands actes (sauver un dirigeant, démasquer un espion, incendier un temple) peuvent valoir plusieurs marques d’un coup. Les alliés et les ennemis de la faction peuvent réagir aussi : envisagez une marque auprès des factions qui sont Alliés ou Ennemis jurés de celle qui est concernée.",
+      "Close": "Fermer",
+      "Effect": {
+        "Title": "À la table",
+        "closeAllies": "La faction prend de vrais risques pour vous. Une fois par session, vous pouvez lui demander une aide importante. Avantage aux jets pour influencer ses membres.",
+        "allies": "Ses membres vous aident même s’il leur en coûte un peu. Avantage aux jets pour influencer ses membres.",
+        "friendly": "Ses membres rendent des services qui ne demandent ni gros effort ni grand risque.",
+        "neutral": "Vous êtes un visage parmi d’autres.",
+        "unfriendly": "Ses membres sont peu serviables ; même les petits services ont un prix.",
+        "enemies": "Ses membres vous mettent des bâtons dans les roues. Désavantage aux jets pour les influencer.",
+        "nemeses": "La faction est prête à tout pour vous voir souffrir. Désavantage aux jets pour influencer ses membres, et le MJ peut faire un acte contre vous quand on vous reconnaît."
+      }
+    },
+    "Sheet": {
+      "Label": "Faction de Five Banners",
+      "Name": "Nom de la faction",
+      "Kind": "Type de faction",
+      "KindPlaceholder": "Nation, guilde, culte, ordre…",
+      "MottoPlaceholder": "Devise ou credo",
+      "Color": "Couleur de la bannière",
+      "ChangeBanner": "Changer l’image de la bannière",
+      "Description": "Description",
+      "Assets": "Atouts",
+      "Problems": "Problèmes",
+      "GMNotes": "Notes du MJ",
+      "KnownBy": "Connue de",
+      "KnownByHint": "Les personnages qui ont rencontré cette faction et leur réputation auprès d’elle. Déposez ici un personnage ou le groupe pour les présenter.",
+      "KnownByHintPlayer": "La réputation de vos personnages auprès de cette faction.",
+      "KnownByNone": "Aucun personnage n’a encore rencontré cette faction.",
+      "IntroduceAll": "Présenter à tous les personnages joueurs",
+      "Tabs": {
+        "overview": "Aperçu",
+        "relations": "Relations",
+        "objectives": "Objectifs",
+        "reputation": "Réputation",
+        "notes": "Notes du MJ"
+      }
+    },
+    "Objectives": {
+      "Title": "Comptes à rebours des objectifs",
+      "Hint": "Préparez chaque objectif ici, puis lancez-le comme compte à rebours dans le suivi des comptes à rebours et faites-le avancer là-bas. Faites avancer un compte à rebours par faction chaque semaine de jeu. Les objectifs majeurs demandent 10 étapes, les mineurs de 4 à 6. Une faction peut poursuivre à la fois un objectif majeur et jusqu’à deux objectifs mineurs.",
+      "major": "Majeur",
+      "minor": "Mineur",
+      "NamePlaceholder": "Que cherche la faction ?",
+      "Steps": "Étapes (valeur de départ du compte à rebours)",
+      "Remaining": "Crans restants du compte à rebours",
+      "Secret": "Caché aux joueurs (cliquez pour révéler)",
+      "Public": "Visible par les joueurs (cliquez pour cacher)",
+      "Remove": "Supprimer l’objectif",
+      "AddMajor": "Objectif majeur",
+      "AddMinor": "Objectif mineur",
+      "None": "Aucun objectif pour l’instant.",
+      "Start": "Lancer le compte à rebours",
+      "StartHint": "Ajouter cet objectif au suivi des comptes à rebours, comme compte à rebours narratif",
+      "Started": "{name} est maintenant dans le suivi des comptes à rebours.",
+      "NotStarted": "Pas commencé",
+      "OpenCountdowns": "Modifier dans le suivi des comptes à rebours",
+      "Done": "Compte à rebours terminé : l’objectif est atteint. Choisissez un nouvel objectif en fonction de la fiction.",
+      "RemoveConfirm": "Supprimer <strong>{name}</strong> ? Son compte à rebours sera aussi retiré du suivi des comptes à rebours."
+    },
+    "Althas": {
+      "Folder": "Five Banners",
+      "Federation": "Fédération de cités-États",
+      "Theocracy": "Théocratie",
+      "Republic": "République",
+      "Magocracy": "Magocratie",
+      "Monarchy": "Monarchie",
+      "Created": "{count} nations d’Althas créées dans le dossier Five Banners."
+    },
+    "Menu": {
+      "Legend": "Five Banners",
+      "NewFaction": "Nouvelle faction",
+      "NewFactionName": "Nouvelle faction",
+      "Althas": "Créer les cinq nations"
+    },
+    "Ring": {
+      "Label": "Five Banners Burning (Core Rulebook)"
+    },
+    "Notify": {
+      "GMOnly": "Seul le MJ peut présenter des personnages à une faction.",
+      "Introduced": "Rencontre avec {faction} : {names}.",
+      "AlreadyKnown": "La faction {faction} leur est déjà connue.",
+      "RingMissing": "Five Banners : le module Daggerheart Core Rulebook installé ne contient pas l’illustration d’anneau de jeton Five Banners Burning. Mettez ce module à jour ou désactivez l’option d’anneau de jeton."
+    },
+    "Settings": {
+      "SheetTheme": {
+        "Name": "Thème de feuille Five Banners Burning",
+        "Hint": "Affiche toutes les feuilles compatibles avec les thèmes du Core Rulebook dans le thème Five Banners Burning, quel que soit le thème choisi par chacun. Désactiver cette option (ou le module) rétablit le choix de chacun."
+      },
+      "TokenRing": {
+        "Name": "Anneau de jeton Five Banners Burning",
+        "Hint": "Utilise l’anneau de jeton dynamique Five Banners Burning du module Core Rulebook au lieu de celui choisi dans les paramètres de Foundry."
+      },
+      "Reputation": {
+        "Name": "Réputation (règle maison)",
+        "Hint": "Suit la réputation de chaque personnage auprès des factions rencontrées, dans l’onglet Factions."
+      },
+      "MarksPerRank": {
+        "Name": "Marques de réputation par cran",
+        "Hint": "Nombre de marques nécessaires pour changer une réputation d’un cran sur l’échelle d’Ennemis jurés à Proches alliés. Mettez 1 pour la modifier directement."
+      },
+      "PlayersMark": {
+        "Name": "Les joueurs peuvent cocher la réputation",
+        "Hint": "Permet aux joueurs de modifier la réputation des personnages qu’ils possèdent. Sinon, seul le MJ le peut."
+      },
+      "Mirror": {
+        "Name": "Relations réciproques entre factions",
+        "Hint": "Quand vous définissez ce qu’une faction pense d’une autre, la même valeur est appliquée dans l’autre sens."
+      }
+    },
+    "Conflict": {
+      "Title": "Five Banners est inactif",
+      "Body": "Five Banners: Factions & Reputation ne peut pas fonctionner tant que ces modules sont activés :",
+      "Hint": "Tant que l’un des deux côtés n’est pas désactivé, l’onglet Factions, le thème de feuille et l’anneau de jeton sont coupés. Vos factions et réputations sont conservées dans tous les cas.",
+      "DisableOthers": "Désactiver {modules}",
+      "DisableSelf": "Désactiver Five Banners",
+      "Later": "Pas maintenant",
+      "Inactive": "Five Banners reste inactif tant que ces modules sont activés : {modules}.",
+      "Player": "Five Banners est inactif car ces modules sont activés : {modules}. Demandez à votre MJ de les désactiver."
+    }
+  }
+}

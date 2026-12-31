@@ -1,0 +1,176 @@
+{
+  "TYPES": {
+    "Item": {
+      "dh-5banners": {
+        "faction": "Fraktion"
+      }
+    }
+  },
+  "DH5B": {
+    "Tab": {
+      "Label": "Fraktionen",
+      "OpenFaction": "Fraktion öffnen",
+      "Expand": "Details und Notizen anzeigen",
+      "Collapse": "Details ausblenden",
+      "Forget": "Von diesem Charakter entfernen",
+      "ForgetConfirm": "<strong>{faction}</strong> aus dem Fraktionen-Reiter von {actor} entfernen? Der Ruf bei dieser Fraktion geht verloren.",
+      "Notes": "Deine Notizen",
+      "NotesPlaceholder": "Kontakte, offene Gefallen, alter Groll …",
+      "Empty": "Noch keiner Fraktion begegnet.",
+      "EmptyGM": "Ziehe eine Fraktion aus der Gegenstände-Seitenleiste auf diesen Bogen (oder auf den Gruppenbogen), sobald die Charaktere ihr begegnen."
+    },
+    "Rating": {
+      "nemeses": "Erzfeinde",
+      "enemies": "Feinde",
+      "unfriendly": "Unfreundlich",
+      "neutral": "Neutral",
+      "friendly": "Freundlich",
+      "allies": "Verbündete",
+      "closeAllies": "Enge Verbündete"
+    },
+    "Relations": {
+      "Title": "Beziehungen",
+      "Hint": "Wie diese Fraktion zu anderen steht, von Erzfeinde (−3) bis Enge Verbündete (+3). Je intensiver die Beziehung, desto stärker setzt sich die Fraktion für oder gegen die andere ein, selbst auf eigenes Risiko.",
+      "MirrorHint": "Änderungen werden bei der anderen Fraktion gespiegelt.",
+      "NotePlaceholder": "Warum? (alter Groll, Handelspakt …)",
+      "Remove": "Beziehung entfernen",
+      "Add": "Beziehung hinzufügen …",
+      "DropHint": "oder eine Fraktion hier ablegen",
+      "None": "Noch keine Beziehungen.",
+      "UnknownHint": "diesem Charakter noch nicht begegnet"
+    },
+    "Reputation": {
+      "Progress": "{into} von {per} bis {next}",
+      "MarkPositive": "Positiven Ruf markieren",
+      "MarkNegative": "Negativen Ruf markieren",
+      "Footer": "Der Ruf ändert sich mit jeder Tat für oder gegen eine Fraktion.",
+      "RuleLink": "Regel für Ruf"
+    },
+    "Rule": {
+      "Title": "Ruf (Hausregel)",
+      "Intro": "Jeder Charakter hat einen Ruf bei jeder Fraktion, der er begegnet ist. Dafür gilt dieselbe Skala wie für die Beziehungen zwischen Fraktionen, von Erzfeinde (−3) bis Enge Verbündete (+3). Alle Charaktere beginnen bei Neutral.",
+      "Marks": "Wenn ein Charakter etwas tut, wovon die Fraktion erfahren würde, markiert die SL Ruf: eine positive Markierung für Taten, die der Fraktion oder ihren Leuten helfen, eine negative für Taten, die ihr schaden oder sie beschämen. Je {per} Markierungen in eine Richtung verschieben die Einstufung um einen Schritt. Markierungen in die andere Richtung löschen zuerst vorhandene, sodass sich ein ruinierter Ruf wieder erholen kann.",
+      "MarksOne": "Wenn ein Charakter etwas tut, wovon die Fraktion erfahren würde, verschiebt die SL seine Einstufung um einen Schritt nach oben für Taten, die der Fraktion oder ihren Leuten helfen, oder um einen Schritt nach unten für Taten, die ihr schaden oder sie beschämen.",
+      "Standing": "Ansehen",
+      "Shifts": "Große Taten (jemanden aus der Führung retten, einen Spion enttarnen, einen Tempel niederbrennen) können mehrere Markierungen auf einmal wert sein. Auch die Verbündeten und Feinde der Fraktion können reagieren: Erwäge eine Markierung bei Fraktionen, die mit der betroffenen verbündet oder verfeindet sind.",
+      "Close": "Schließen",
+      "Effect": {
+        "Title": "Am Spieltisch",
+        "closeAllies": "Die Fraktion geht für dich echte Risiken ein. Einmal pro Spielsitzung kannst du sie um bedeutende Hilfe bitten. Vorteil auf Würfe, um ihre Mitglieder zu beeinflussen.",
+        "allies": "Mitglieder helfen dir, auch wenn es sie etwas kostet. Vorteil auf Würfe, um ihre Mitglieder zu beeinflussen.",
+        "friendly": "Mitglieder leisten Hilfe, die wenig Aufwand oder Risiko erfordert.",
+        "neutral": "Du bist ein Gesicht unter vielen.",
+        "unfriendly": "Mitglieder sind wenig hilfsbereit; selbst kleine Gefallen haben ihren Preis.",
+        "enemies": "Mitglieder behindern dich. Nachteil auf Würfe, um sie zu beeinflussen.",
+        "nemeses": "Die Fraktion nimmt einiges auf sich, um dich leiden zu sehen. Nachteil auf Würfe, um ihre Mitglieder zu beeinflussen, und die SL kann einen Zug gegen dich ausführen, wenn du erkannt wirst."
+      }
+    },
+    "Sheet": {
+      "Label": "Fraktion (Five Banners)",
+      "Name": "Name der Fraktion",
+      "Kind": "Art der Fraktion",
+      "KindPlaceholder": "Nation, Gilde, Kult, Orden …",
+      "MottoPlaceholder": "Motto oder Leitspruch",
+      "Color": "Bannerfarbe",
+      "ChangeBanner": "Bannerbild ändern",
+      "Description": "Beschreibung",
+      "Assets": "Stärken",
+      "Problems": "Probleme",
+      "GMNotes": "SL-Notizen",
+      "KnownBy": "Bekannt bei",
+      "KnownByHint": "Charaktere, die dieser Fraktion begegnet sind, und ihr Ruf bei ihr. Lege einen Charakter oder die Gruppe hier ab, um sie miteinander bekannt zu machen.",
+      "KnownByHintPlayer": "Der Ruf deiner Charaktere bei dieser Fraktion.",
+      "KnownByNone": "Noch kein Charakter ist dieser Fraktion begegnet.",
+      "IntroduceAll": "Mit allen Spielercharakteren bekannt machen",
+      "Tabs": {
+        "overview": "Übersicht",
+        "relations": "Beziehungen",
+        "objectives": "Ziele",
+        "reputation": "Ruf",
+        "notes": "SL-Notizen"
+      }
+    },
+    "Objectives": {
+      "Title": "Ziel-Countdowns",
+      "Hint": "Plane hier jedes Ziel, starte es dann als Countdown in der Countdown-Anzeige und zähle es dort herunter. Rücke pro Spielwelt-Woche bei jeder Fraktion einen Countdown vor. Große Ziele brauchen 10 Schritte, kleine 4 bis 6. Eine Fraktion kann gleichzeitig ein großes und bis zu zwei kleine Ziele verfolgen.",
+      "major": "Groß",
+      "minor": "Klein",
+      "NamePlaceholder": "Worauf hat es die Fraktion abgesehen?",
+      "Steps": "Schritte (Startwert des Countdowns)",
+      "Remaining": "Verbleibende Schritte im Countdown",
+      "Secret": "Vor Spielenden verborgen (klicken zum Aufdecken)",
+      "Public": "Für Spielende sichtbar (klicken zum Verbergen)",
+      "Remove": "Ziel entfernen",
+      "AddMajor": "Großes Ziel",
+      "AddMinor": "Kleines Ziel",
+      "None": "Noch keine Ziele.",
+      "Start": "Countdown starten",
+      "StartHint": "Dieses Ziel als erzählerischen Countdown in die Countdown-Anzeige aufnehmen",
+      "Started": "{name} ist jetzt in der Countdown-Anzeige.",
+      "NotStarted": "Nicht gestartet",
+      "OpenCountdowns": "In der Countdown-Anzeige bearbeiten",
+      "Done": "Countdown abgelaufen: Das Ziel ist erreicht. Wähle ein neues Ziel, das zur Geschichte passt.",
+      "RemoveConfirm": "<strong>{name}</strong> entfernen? Der zugehörige Countdown wird auch aus der Countdown-Anzeige entfernt."
+    },
+    "Althas": {
+      "Folder": "Five Banners",
+      "Federation": "Bund von Stadtstaaten",
+      "Theocracy": "Theokratie",
+      "Republic": "Republik",
+      "Magocracy": "Magokratie",
+      "Monarchy": "Monarchie",
+      "Created": "{count} Nationen von Althas im Ordner „Five Banners“ erstellt."
+    },
+    "Menu": {
+      "Legend": "Five Banners",
+      "NewFaction": "Neue Fraktion",
+      "NewFactionName": "Neue Fraktion",
+      "Althas": "Die fünf Nationen erstellen"
+    },
+    "Ring": {
+      "Label": "Five Banners Burning (Core Rulebook)"
+    },
+    "Notify": {
+      "GMOnly": "Nur die SL kann Charaktere mit einer Fraktion bekannt machen.",
+      "Introduced": "Neue Bekanntschaft mit {faction}: {names}.",
+      "AlreadyKnown": "{faction} ist ihnen bereits bekannt.",
+      "RingMissing": "Five Banners: Das installierte Core-Rulebook-Modul für Daggerheart enthält keinen Token-Ring für Five Banners Burning. Aktualisiere das Modul oder schalte die Option für den Token-Ring aus."
+    },
+    "Settings": {
+      "SheetTheme": {
+        "Name": "Bogendesign „Five Banners Burning“",
+        "Hint": "Zeigt alle Bögen, die die Designs des Core Rulebook unterstützen, im Design von Five Banners Burning, egal welches Design jemand gewählt hat. Wird die Option ausgeschaltet (oder das Modul deaktiviert), gilt wieder die eigene Wahl."
+      },
+      "TokenRing": {
+        "Name": "Token-Ring „Five Banners Burning“",
+        "Hint": "Verwendet den dynamischen Token-Ring für Five Banners Burning aus dem Core-Rulebook-Modul statt des in den Foundry-Einstellungen gewählten Rings."
+      },
+      "Reputation": {
+        "Name": "Ruf (Hausregel)",
+        "Hint": "Verfolgt im Fraktionen-Reiter den Ruf jedes Charakters bei den Fraktionen, denen er begegnet ist."
+      },
+      "MarksPerRank": {
+        "Name": "Rufmarkierungen pro Schritt",
+        "Hint": "Wie viele Markierungen den Ruf auf der Skala von Erzfeinde bis Enge Verbündete um einen Schritt verschieben. Bei 1 ändert sich die Einstufung direkt."
+      },
+      "PlayersMark": {
+        "Name": "Spielende dürfen Ruf markieren",
+        "Hint": "Spielende dürfen den Ruf ihrer eigenen Charaktere ändern. Sonst kann das nur die SL."
+      },
+      "Mirror": {
+        "Name": "Beziehungen zwischen Fraktionen spiegeln",
+        "Hint": "Wenn du festlegst, wie eine Fraktion zu einer anderen steht, gilt dieselbe Einstufung auch umgekehrt."
+      }
+    },
+    "Conflict": {
+      "Title": "Five Banners ist inaktiv",
+      "Body": "„Five Banners: Factions & Reputation“ läuft nicht, solange diese Module aktiviert sind:",
+      "Hint": "Bis eine Seite deaktiviert ist, sind der Fraktionen-Reiter, das Bogendesign und der Token-Ring aus. Deine Fraktionen und der Ruf bleiben in jedem Fall erhalten.",
+      "DisableOthers": "{modules} deaktivieren",
+      "DisableSelf": "Five Banners deaktivieren",
+      "Later": "Nicht jetzt",
+      "Inactive": "Five Banners ist inaktiv, bis du Folgendes deaktivierst: {modules}.",
+      "Player": "Five Banners ist inaktiv, weil diese Module aktiviert sind: {modules}. Bitte deine SL, sie zu deaktivieren."
+    }
+  }
+}

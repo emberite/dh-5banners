@@ -1,0 +1,176 @@
+{
+  "TYPES": {
+    "Item": {
+      "dh-5banners": {
+        "faction": "Facción"
+      }
+    }
+  },
+  "DH5B": {
+    "Tab": {
+      "Label": "Facciones",
+      "OpenFaction": "Abrir la facción",
+      "Expand": "Mostrar detalles y notas",
+      "Collapse": "Ocultar detalles",
+      "Forget": "Quitar de este personaje",
+      "ForgetConfirm": "¿Quitar <strong>{faction}</strong> de la pestaña Facciones de {actor}? Se perderá su reputación con ella.",
+      "Notes": "Tus notas",
+      "NotesPlaceholder": "Contactos, favores pendientes, rencores…",
+      "Empty": "Aún no has conocido ninguna facción.",
+      "EmptyGM": "Arrastra una facción desde la barra lateral de Objetos a esta hoja (o a la hoja del grupo) cuando los personajes la conozcan."
+    },
+    "Rating": {
+      "nemeses": "Némesis",
+      "enemies": "Enemigos",
+      "unfriendly": "Hostil",
+      "neutral": "Neutral",
+      "friendly": "Amistosa",
+      "allies": "Aliados",
+      "closeAllies": "Aliados cercanos"
+    },
+    "Relations": {
+      "Title": "Relaciones",
+      "Hint": "Cómo se lleva esta facción con las demás, de Némesis (−3) a Aliados cercanos (+3). Cuanto más intensa es la relación, más actuará la facción a favor o en contra de la otra, incluso arriesgándose ella misma.",
+      "MirrorHint": "Los cambios se reflejan en la otra facción.",
+      "NotePlaceholder": "¿Por qué? (viejo rencor, pacto comercial…)",
+      "Remove": "Quitar relación",
+      "Add": "Añadir una relación…",
+      "DropHint": "o suelta aquí una facción",
+      "None": "Aún no hay relaciones.",
+      "UnknownHint": "este personaje aún no la conoce"
+    },
+    "Reputation": {
+      "Progress": "{into} de {per} hacia {next}",
+      "MarkPositive": "Marcar reputación positiva",
+      "MarkNegative": "Marcar reputación negativa",
+      "Footer": "La reputación cambia con cada acto a favor o en contra de una facción.",
+      "RuleLink": "Regla de reputación"
+    },
+    "Rule": {
+      "Title": "Reputación (regla casera)",
+      "Intro": "Cada personaje tiene una reputación con cada facción que ha conocido. Usa la misma escala que las relaciones entre facciones, de Némesis (−3) a Aliados cercanos (+3), y todos los personajes empiezan en Neutral.",
+      "Marks": "Cuando un personaje hace algo de lo que la facción se enteraría, el DJ marca reputación: una marca positiva por los actos que ayudan a la facción o a su gente, una marca negativa por los que la perjudican o avergüenzan. Cada {per} marcas en una dirección mueven el nivel un paso. Las marcas en la dirección contraria borran primero las existentes, así que una reputación puede recuperarse incluso al borde del abismo.",
+      "MarksOne": "Cuando un personaje hace algo de lo que la facción se enteraría, el DJ sube su nivel un paso por los actos que ayudan a la facción o a su gente, o lo baja un paso por los que la perjudican o avergüenzan.",
+      "Standing": "Nivel",
+      "Shifts": "Los grandes actos (salvar a un líder, desenmascarar a un espía, quemar un templo) pueden valer varias marcas a la vez. Los aliados y enemigos de la facción también pueden reaccionar: plantéate una marca con las facciones que sean Aliados o Némesis de la afectada.",
+      "Close": "Cerrar",
+      "Effect": {
+        "Title": "En la mesa",
+        "closeAllies": "La facción corre riesgos reales por ti. Una vez por sesión, puedes pedirle una ayuda importante. Ventaja en las tiradas para influir en sus miembros.",
+        "allies": "Sus miembros ayudan aunque les cueste algo. Ventaja en las tiradas para influir en ellos.",
+        "friendly": "Sus miembros prestan ayuda que no exija mucho esfuerzo ni riesgo.",
+        "neutral": "Eres una cara más entre muchas.",
+        "unfriendly": "Sus miembros no colaboran; hasta los pequeños favores tienen un precio.",
+        "enemies": "Sus miembros te ponen trabas. Desventaja en las tiradas para influir en ellos.",
+        "nemeses": "La facción se arriesga con tal de verte sufrir. Desventaja en las tiradas para influir en sus miembros, y el DJ puede hacer un movimiento contra ti cuando te reconozcan."
+      }
+    },
+    "Sheet": {
+      "Label": "Facción de Five Banners",
+      "Name": "Nombre de la facción",
+      "Kind": "Tipo de facción",
+      "KindPlaceholder": "Nación, gremio, culto, orden…",
+      "MottoPlaceholder": "Lema o credo",
+      "Color": "Color del estandarte",
+      "ChangeBanner": "Cambiar la imagen del estandarte",
+      "Description": "Descripción",
+      "Assets": "Recursos",
+      "Problems": "Problemas",
+      "GMNotes": "Notas del DJ",
+      "KnownBy": "Conocida por",
+      "KnownByHint": "Personajes que han conocido esta facción y su reputación con ella. Suelta aquí un personaje o el grupo para presentarlos.",
+      "KnownByHintPlayer": "La reputación de tus personajes con esta facción.",
+      "KnownByNone": "Ningún personaje ha conocido aún esta facción.",
+      "IntroduceAll": "Presentar a todos los personajes jugadores",
+      "Tabs": {
+        "overview": "Resumen",
+        "relations": "Relaciones",
+        "objectives": "Objetivos",
+        "reputation": "Reputación",
+        "notes": "Notas del DJ"
+      }
+    },
+    "Objectives": {
+      "Title": "Cuentas atrás de objetivos",
+      "Hint": "Planifica aquí cada objetivo, luego inícialo como cuenta atrás en el panel de cuentas atrás y avánzalo allí. Avanza una cuenta atrás por facción cada semana de juego. Los objetivos mayores requieren 10 pasos; los menores, de 4 a 6. Una facción puede perseguir a la vez un objetivo mayor y hasta dos menores.",
+      "major": "Mayor",
+      "minor": "Menor",
+      "NamePlaceholder": "¿Qué busca la facción?",
+      "Steps": "Pasos (el valor inicial de la cuenta atrás)",
+      "Remaining": "Pasos restantes de la cuenta atrás",
+      "Secret": "Oculto a los jugadores (haz clic para revelarlo)",
+      "Public": "Visible para los jugadores (haz clic para ocultarlo)",
+      "Remove": "Quitar objetivo",
+      "AddMajor": "Objetivo mayor",
+      "AddMinor": "Objetivo menor",
+      "None": "Aún no hay objetivos.",
+      "Start": "Iniciar cuenta atrás",
+      "StartHint": "Añade este objetivo al panel de cuentas atrás como cuenta atrás narrativa",
+      "Started": "{name} ya está en el panel de cuentas atrás.",
+      "NotStarted": "Sin iniciar",
+      "OpenCountdowns": "Editar en el panel de cuentas atrás",
+      "Done": "Cuenta atrás completada: el objetivo se ha cumplido. Elige uno nuevo a partir de la ficción.",
+      "RemoveConfirm": "¿Quitar <strong>{name}</strong>? Su cuenta atrás también se quitará del panel de cuentas atrás."
+    },
+    "Althas": {
+      "Folder": "Five Banners",
+      "Federation": "Federación de ciudades-estado",
+      "Theocracy": "Teocracia",
+      "Republic": "República",
+      "Magocracy": "Magocracia",
+      "Monarchy": "Monarquía",
+      "Created": "Se han creado {count} naciones de Althas en la carpeta Five Banners."
+    },
+    "Menu": {
+      "Legend": "Five Banners",
+      "NewFaction": "Nueva facción",
+      "NewFactionName": "Nueva facción",
+      "Althas": "Crear las Cinco Naciones"
+    },
+    "Ring": {
+      "Label": "Five Banners Burning (Core Rulebook)"
+    },
+    "Notify": {
+      "GMOnly": "Solo el DJ puede presentar personajes a una facción.",
+      "Introduced": "{names}: primer encuentro con {faction}.",
+      "AlreadyKnown": "Ya conocen {faction}.",
+      "RingMissing": "Five Banners: el módulo Daggerheart Core Rulebook instalado no incluye el anillo de token de Five Banners Burning. Actualiza ese módulo o desactiva la opción del anillo de token."
+    },
+    "Settings": {
+      "SheetTheme": {
+        "Name": "Tema de hoja de Five Banners Burning",
+        "Hint": "Muestra todas las hojas compatibles con los temas de Core Rulebook en el tema de Five Banners Burning, sea cual sea el que haya elegido cada usuario. Al desactivarlo (o desactivar el módulo), cada uno recupera su elección."
+      },
+      "TokenRing": {
+        "Name": "Anillo de token de Five Banners Burning",
+        "Hint": "Usa el anillo de token dinámico de Five Banners Burning del módulo Core Rulebook en lugar del elegido en los ajustes de Foundry."
+      },
+      "Reputation": {
+        "Name": "Reputación (regla casera)",
+        "Hint": "Registra en la pestaña Facciones la reputación de cada personaje con las facciones que ha conocido."
+      },
+      "MarksPerRank": {
+        "Name": "Marcas de reputación por paso",
+        "Hint": "Cuántas marcas mueven una reputación un paso en la escala de Némesis a Aliados cercanos. Pon 1 para mover el nivel directamente."
+      },
+      "PlayersMark": {
+        "Name": "Los jugadores pueden marcar reputación",
+        "Hint": "Permite que los jugadores cambien la reputación de los personajes que poseen. Si no, solo puede hacerlo el DJ."
+      },
+      "Mirror": {
+        "Name": "Reflejar las relaciones entre facciones",
+        "Hint": "Cuando defines qué siente una facción por otra, se aplica el mismo nivel en sentido inverso."
+      }
+    },
+    "Conflict": {
+      "Title": "Five Banners está inactivo",
+      "Body": "Five Banners: Factions & Reputation no puede funcionar mientras estos módulos estén activados:",
+      "Hint": "Hasta que se desactive una de las partes, la pestaña Facciones, el tema de hoja y el anillo de token están apagados. Tus facciones y reputaciones se conservan en cualquier caso.",
+      "DisableOthers": "Desactivar {modules}",
+      "DisableSelf": "Desactivar Five Banners",
+      "Later": "Ahora no",
+      "Inactive": "Five Banners estará inactivo hasta que desactives: {modules}.",
+      "Player": "Five Banners está inactivo porque estos módulos están activados: {modules}. Pide a tu DJ que los desactive."
+    }
+  }
+}
