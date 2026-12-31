@@ -39,7 +39,7 @@
     ],
     "conflicts": [
       {
-        "id": "dh-hotpot",
+        "id": "dh-potluck",
         "type": "module",
         "reason": "Five Banners can't run alongside this module and stays inactive while it is enabled."
       },

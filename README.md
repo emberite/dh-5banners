@@ -14,7 +14,7 @@ A Foundry VTT module for running the **Five Banners Burning** campaign frame in 
 
 Five Banners can't run alongside these modules, and they must be disabled:
 
-- [Hotpot: Beast Feast Cooking](https://github.com/emberite/dh-hotpot) (`dh-hotpot`)
+- [Potluck: Beast Feast Cooking](https://github.com/emberite/dh-potluck) (`dh-potluck`)
 - `dh-weredragon`
 - `dh-horizon`
 

@@ -5,7 +5,7 @@ import { MODULE_ID } from './rules.mjs';
  * "Known Conflict" and loads both anyway, so the module checks for them itself and stays
  * inactive while any of them is enabled.
  */
-export const CONFLICTS = ['dh-hotpot', 'dh-weredragon', 'dh-horizon'];
+export const CONFLICTS = ['dh-potluck', 'dh-weredragon', 'dh-horizon'];
 
 /** Active conflicting modules (valid from the init hook on). */
 export function activeConflicts() {
